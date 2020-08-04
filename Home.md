@@ -1,11 +1,7 @@
 ```lua
--- create a new query, targeting a particular "environment"; 
--- returns the global configuration for that environment
-local global = store:query({ system='windows', action='vs2019' })
+-- configuration for Project1 common to all workspaces
+local prj1 = global:select({ projects='Project1' })
 
--- from the global scope, get the configuration for specific workspace
-local wks = global:select({ workspaces='Workspace1' }
-
--- from that workspace, get the configuration for a specific project
-local prj = wks:select({ projects='Project1' })
+-- all DLL configuration
+local prj1 = global:select({ kind='SharedLib' })
 ```
