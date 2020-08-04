@@ -1,3 +1,4 @@
+```lua
 local wks = store:query():select({ workspaces='Workspace1' })
 
 -- this project inherits values from the workspacae
@@ -17,3 +18,4 @@ prj2:inheritValues():fetch('defines')
 -- in the previous system
 local files = prj2:
 	select({ platforms='Win64', configurations='Debug' })
+```
